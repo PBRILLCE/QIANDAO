@@ -1,9 +1,9 @@
 {
   "artifact": "cloud_functions.zip",
-  "sha256": "dcf1eacd2f1a376b39e219f5773f7c09c0110043ba66c0518b52c063def3bc4f",
-  "size_bytes": 18192685,
-  "built_from_commit": "dd1f840fb1b0a8c1c4b6eaa8dc1bf0a3ba565e7c",
-  "validated_build_run": "https://github.com/angel12538/skyland-auto-sign2/actions/runs/48539788097",
+  "sha256": "bd0a3c37497689fafbcfd1813f6d2db78d4f1c7ababcade98d5adddde5aff171",
+  "size_bytes": 18193317,
+  "built_from_commit": "cf9bcf04a64b771f7118c187751330ede8d20eaf",
+  "validated_build_run": "https://github.com/angel12538/skyland-auto-sign2/actions/runs/48550121802",
   "build_info": {
     "python": "3.11.18",
     "machine": "x86_64",
@@ -25,7 +25,7 @@
     "src/push/serverchan_max.py": "f1ab1f690a8cc38bf04087af7a27cd2d773da807ffe422e9b74d2354ba26ae17",
     "src/safe_logging.py": "00ded92e63bbb99346aff78dbf4da8562b8f0ac5165aeb850699edd5c9317c2b",
     "src/SecuritySm.py": "3c0d25395ec2147b2b98e0b8f9db0d1c9de729cb50aa82f6567e4637ac9efc70",
-    "src/skyland.py": "2ec2d574f4222e0cfe05d3fffca13c370ff94108ae0c843a676a01f1cf23712c",
+    "src/skyland.py": "1c0215fdde5feec7576dfe1214a3158ab1e65952c4752e9de7e28316dadb279c",
     "requirements.txt": "13c8707c721b442614984713627790c9651608bf808edf88c702de50b9cb4db9",
     "cloud_functions/bootstrap": "c38a24d5a341193c076aea902111436189b9d99c4274f22074b956ba7656ceba"
   }
